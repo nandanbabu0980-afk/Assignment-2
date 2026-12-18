@@ -1,52 +1,64 @@
 # Online Registration Website
 
-This is a **PHP website** (not an installable mobile/desktop app). It uses HTML, CSS, JavaScript, jQuery and PHP.
+This is a **PHP-based Online Registration Website** (not an installable mobile or desktop application). It is developed using HTML, CSS, JavaScript, jQuery and PHP.
 
-## Features / constraints included
+## Features / Constraints Included
 
-- Responsive website layout for desktop and mobile.
+- Responsive website layout for desktop and mobile devices.
 - Registration form with full name, email, mobile number, date of birth, gender, course/programme and address.
-- Mobile number accepts **exactly 10 digits**.
-- Email address is checked for a valid email format.
-- Applicant must be **above 18 years old** (must have completed 19 years).
+- Mobile number accepts exactly 10 digits.
+- Email address is validated for the correct format.
+- Applicant must be above 18 years old (must have completed 19 years).
 - jQuery validation checks the form before submission.
 - Focus automatically moves to the first field that needs correction.
-- PHP repeats the important checks on the server.
+- PHP performs server-side validation.
 - On successful submission, a styled page displays the submitted details.
 - Print button and New Registration link.
-- No database is required; this demo displays the submitted details but does not save them.
+- No database is required. This demo displays submitted details but does not save them.
 
-## Website files
+## Technologies Used
 
-Keep these files together in the same website folder:
+- HTML – Website structure
+- CSS – Styling and responsive layout
+- JavaScript – Client-side functionality
+- jQuery – Form validation
+- PHP – Server-side validation and form processing
 
-- `index.php` — form, PHP validation and submitted-details page
-- `style.css` — website styling
-- `script.js` — jQuery form validation
+## Website Files
 
-## Test it on your computer (Windows + XAMPP)
+Keep these three files together in the same website folder:
+
+- `index.php` – Registration form, PHP validation and submitted-details page
+- `style.css` – Website styling
+- `script.js` – jQuery form validation
+
+## Run the Website Locally Using XAMPP
 
 1. Install and open XAMPP.
-2. Copy the extracted `online_registration_website` folder into `C:\\xampp\\htdocs\\`.
-3. Start **Apache** in the XAMPP Control Panel.
-4. Open this address in Chrome: `http://localhost/online_registration_website/`
-5. Fill the form and click **Submit Application**.
+2. Copy the `online_registration_website` folder into `C:\xampp\htdocs\`.
+3. Start Apache in the XAMPP Control Panel.
+4. Open Chrome and visit:
 
-Do not open `index.php` by double-clicking it or with VS Code Live Server. PHP needs a PHP-enabled web server such as Apache.
+   `http://localhost/online_registration_website/`
 
-## Publish it as a public website using PHP hosting
+5. Fill in the registration form and click Submit Application.
 
-You need a web-hosting account that supports PHP (for example, InfinityFree or another PHP shared host).
+**Note:** PHP requires a PHP-enabled web server. Do not open `index.php` by double-clicking it or using VS Code Live Server.
 
-1. Create/sign in to your PHP hosting account and create a website/domain or subdomain.
-2. Open the hosting **File Manager**.
-3. Open the website's document-root folder. It is commonly named `htdocs`, `public_html` or `www` (use the folder specified by your host).
-4. Upload the three website files: `index.php`, `style.css` and `script.js` directly into that document-root folder.
-   - Important: `index.php` must be directly inside the document-root folder, not buried inside an extra folder.
-5. Visit the domain/subdomain shown in your hosting dashboard. The website should open.
+## Deployment – InfinityFree
 
-The hosting provider creates the public website URL. This ZIP itself does not create or reserve a domain, and it cannot generate a live URL until you upload it to a hosting account.
+The website is uploaded to InfinityFree PHP hosting.
 
-## Important note
+**Hosting provider:** InfinityFree
 
-This is suitable as a demonstration/college project. It does not store applications. Do not collect real personal information until you add secure database storage, access controls, HTTPS and a suitable privacy notice.
+**Domain:** https://nandan-02.infinityfree.me
+
+**Deployment URL (website folder):**
+
+https://nandan-02.infinityfree.me/online_registration_website/
+
+The website files are uploaded inside the `htdocs/online_registration_website/` folder.
+
+## Important Note
+
+This project is suitable for a college demonstration. It does not store registration details in a database. Do not collect real personal information until secure database storage, access controls, HTTPS and a suitable privacy notice are implemented.
